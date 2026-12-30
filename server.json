@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.sztaiyan/component-sourcing",
+  "description": "Search 540,000+ electronic components, power modules, and enterprise hardware in Shenzhen/HK and submit single-part RFQs or 1-200 line BOMs.",
+  "status": "active",
+  "websiteUrl": "https://sztaiyan.com/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sztaiyan.com/mcp"
+    }
+  ]
+}

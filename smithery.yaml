@@ -1,0 +1,4 @@
+# Smithery.ai Remote MCP Configuration
+startCommand:
+  type: http
+  url: https://sztaiyan.com/mcp
